@@ -1,3 +1,3 @@
 # GT VPN
 
-Demo UI of GT VPN for Android TV. Site: landing page with the demo APK.
+VPN client for Android TV and phone. Download: https://github.com/mosom9672-netizen/gt-vpn/releases/latest/download/GTVPN.apk
