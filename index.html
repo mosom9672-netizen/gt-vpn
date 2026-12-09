@@ -32,6 +32,6 @@ footer{border-top:1px solid #1B2842;padding:24px 0;color:#8A97AD;font-size:14px}
 <footer>GT VPN &copy; 2026. Free public servers can be slow or go offline and the server operator can see the sites you visit. Avoid logging in to banking or personal accounts through them.</footer>
 </div><script>
 document.getElementById("dl").addEventListener("click",async function(e){e.preventDefault();var a=this,t=a.textContent;a.textContent="Preparing...";
-try{var r=await fetch("apk.b64.txt");var s=(await r.text()).trim();var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+try{var r1=await fetch("apk1.b64.txt"),r2=await fetch("apk2.b64.txt");var s=((await r1.text()).trim()+(await r2.text()).trim());var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
 var b=new Blob([u],{type:"application/vnd.android.package-archive"});var l=document.createElement("a");l.href=URL.createObjectURL(b);l.download="GTVPN-demo.apk";document.body.appendChild(l);l.click();l.remove();}catch(x){alert("Download failed, try again")}a.textContent=t;});
 </script></body></html>
